@@ -1,4 +1,4 @@
-FROM python:3.15.2-slim AS build
+FROM python:3.16.0a2-slim AS build
 
 WORKDIR /opt/octodns
 
