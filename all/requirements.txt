@@ -1,4 +1,4 @@
-octodns==1.22.0
+octodns==1.23.0
 octodns-azure==1.2.0
 octodns-bind==1.1.0
 octodns-cloudflare==2.0.1
